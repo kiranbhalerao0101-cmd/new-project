@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Business Assistant & Profit Tracker</title>
+  <meta name="description" content="Smart AI-powered business management app for small business owners. Track sales, expenses, inventory and get AI predictions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">📊</span>
+        <span class="logo-text">BizAI</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#tech">Technology</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary nav-cta">Get Early Access</a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#how">How It Works</a>
+      <a href="#tech">Technology</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">🚀 AI-Powered Business Management</div>
+        <h1 class="hero-title">
+          Smart Business.<br/>
+          <span class="gradient-text">Better Decisions.</span><br/>
+          More Growth.
+        </h1>
+        <p class="hero-subtitle">
+          The AI assistant that helps small business owners track sales, manage inventory,
+          calculate profits, and predict future performance — all in one app.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary btn-lg">Get Early Access →</a>
+          <a href="#features" class="btn btn-outline btn-lg">See Features</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Business Screens</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">AI</span>
+            <span class="stat-label">Predictions</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">3</span>
+            <span class="stat-label">Languages</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">24/7</span>
+            <span class="stat-label">AI Assistant</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="app-header">
+              <span>📊 BizAI Dashboard</span>
+              <span class="app-time">9:41</span>
+            </div>
+            <div class="app-greeting">Good morning, Kiran! 👋</div>
+            <div class="app-cards">
+              <div class="app-card green">
+                <div class="app-card-label">Today's Sales</div>
+                <div class="app-card-value">₹24,500</div>
+                <div class="app-card-change">↑ 12% vs yesterday</div>
+              </div>
+              <div class="app-card blue">
+                <div class="app-card-label">Net Profit</div>
+                <div class="app-card-value">₹8,200</div>
+                <div class="app-card-change">↑ 8% vs yesterday</div>
+              </div>
+            </div>
+            <div class="app-chart">
+              <div class="chart-label">Weekly Sales</div>
+              <div class="chart-bars">
+                <div class="bar" style="height:40%"><span>M</span></div>
+                <div class="bar" style="height:65%"><span>T</span></div>
+                <div class="bar" style="height:50%"><span>W</span></div>
+                <div class="bar" style="height:80%"><span>T</span></div>
+                <div class="bar active" style="height:95%"><span>F</span></div>
+                <div class="bar" style="height:70%"><span>S</span></div>
+                <div class="bar" style="height:45%"><span>S</span></div>
+              </div>
+            </div>
+            <div class="app-ai">
+              <div class="ai-bubble">
+                🤖 Your Friday sales are 23% above average. Consider restocking Rice and Dal.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-card card-1">📦 Low Stock Alert<br/><small>Rice — 5 units left</small></div>
+        <div class="floating-card card-2">💰 Profit Up<br/><small>+18% this week</small></div>
+        <div class="floating-card card-3">🔮 AI Prediction<br/><small>High demand tomorrow</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem">
+    <div class="container">
+      <div class="section-label">The Problem</div>
+      <h2 class="section-title">Running a business with a notebook is hard</h2>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <span class="problem-icon">📓</span>
+          <p>Manual records in notebooks get lost and are hard to analyze</p>
+        </div>
+        <div class="problem-card">
+          <span class="problem-icon">📉</span>
+          <p>No clear picture of actual profit after all expenses</p>
+        </div>
+        <div class="problem-card">
+          <span class="problem-icon">📦</span>
+          <p>Running out of stock unexpectedly causes lost sales</p>
+        </div>
+        <div class="problem-card">
+          <span class="problem-icon">🤷</span>
+          <p>No data to predict what will sell next week</p>
+        </div>
+        <div class="problem-card">
+          <span class="problem-icon">⏰</span>
+          <p>Hours wasted making reports that could be automated</p>
+        </div>
+        <div class="problem-card">
+          <span class="problem-icon">❓</span>
+          <p>No way to get quick answers about your own business</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">Features</div>
+      <h2 class="section-title">Everything your business needs</h2>
+      <p class="section-subtitle">One app that replaces your notebook, spreadsheet, and business advisor.</p>
+      <div class="features-grid">
+
+        <div class="feature-card featured">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Business Assistant</h3>
+          <p>Ask any business question in English, Hindi, or Marathi. Get instant answers based on your real data — sales trends, top products, profit analysis.</p>
+          <ul class="feature-list">
+            <li>✓ Text and voice input</li>
+            <li>✓ Daily/weekly/monthly summaries</li>
+            <li>✓ Smart suggestions</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Business Dashboard</h3>
+          <p>See your complete business performance at a glance — sales, expenses, profit, and best-selling products with beautiful charts.</p>
+          <ul class="feature-list">
+            <li>✓ Real-time metrics</li>
+            <li>✓ Performance charts</li>
+            <li>✓ Pending payments</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>Profit & Loss Tracking</h3>
+          <p>Automatically calculate revenue, cost of goods, operating expenses, and net profit. Generate professional P&L reports instantly.</p>
+          <ul class="feature-list">
+            <li>✓ Auto calculations</li>
+            <li>✓ Expense tracking</li>
+            <li>✓ P&L reports</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📦</div>
+          <h3>Inventory Management</h3>
+          <p>Track every product in your store. Get alerts when stock runs low. Never lose a sale because you ran out of a product again.</p>
+          <ul class="feature-list">
+            <li>✓ Stock tracking</li>
+            <li>✓ Low stock alerts</li>
+            <li>✓ Purchase records</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🔮</div>
+          <h3>AI Sales Predictions</h3>
+          <p>Machine learning models analyze your historical data to predict future sales, demand spikes, and inventory needs.</p>
+          <ul class="feature-list">
+            <li>✓ Sales forecasting</li>
+            <li>✓ Demand prediction</li>
+            <li>✓ Anomaly detection</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📑</div>
+          <h3>Complete Records</h3>
+          <p>Maintain digital records of customers, suppliers, sales history, purchases, and expenses. Everything organized and searchable.</p>
+          <ul class="feature-list">
+            <li>✓ Customer records</li>
+            <li>✓ Supplier records</li>
+            <li>✓ Full history</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD PREVIEW -->
+  <section class="dashboard-preview" id="dashboard">
+    <div class="container">
+      <div class="section-label">App Preview</div>
+      <h2 class="section-title">Powerful dashboard, simple interface</h2>
+      <div class="dashboard-mockup">
+        <div class="dash-sidebar">
+          <div class="dash-logo">📊 BizAI</div>
+          <nav class="dash-nav">
+            <a class="dash-link active">🏠 Dashboard</a>
+            <a class="dash-link">💰 Sales</a>
+            <a class="dash-link">📦 Inventory</a>
+            <a class="dash-link">💸 Expenses</a>
+            <a class="dash-link">📈 Reports</a>
+            <a class="dash-link">🤖 AI Assistant</a>
+            <a class="dash-link">👥 Customers</a>
+            <a class="dash-link">⚙️ Settings</a>
+          </nav>
+        </div>
+        <div class="dash-main">
+          <div class="dash-header">
+            <div>
+              <h3>Good morning, Kiran! 👋</h3>
+              <p>Here's your business summary for today</p>
+            </div>
+            <div class="dash-date">Friday, Oct 11, 2026</div>
+          </div>
+          <div class="dash-stats">
+            <div class="dash-stat green">
+              <div class="ds-icon">💰</div>
+              <div class="ds-info">
+                <div class="ds-val">₹24,500</div>
+                <div class="ds-label">Today's Revenue</div>
+                <div class="ds-change up">↑ 12%</div>
+              </div>
+            </div>
+            <div class="dash-stat blue">
+              <div class="ds-icon">📈</div>
+              <div class="ds-info">
+                <div class="ds-val">₹8,200</div>
+                <div class="ds-label">Net Profit</div>
+                <div class="ds-change up">↑ 8%</div>
+              </div>
+            </div>
+            <div class="dash-stat purple">
+              <div class="ds-icon">📦</div>
+              <div class="ds-info">
+                <div class="ds-val">142</div>
+                <div class="ds-label">Items Sold</div>
+                <div class="ds-change up">↑ 5%</div>
+              </div>
+            </div>
+            <div class="dash-stat orange">
+              <div class="ds-icon">⚠️</div>
+              <div class="ds-info">
+                <div class="ds-val">3</div>
+                <div class="ds-label">Low Stock Items</div>
+                <div class="ds-change down">Needs attention</div>
+              </div>
+            </div>
+          </div>
+          <div class="dash-bottom">
+            <div class="dash-chart-box">
+              <div class="dash-chart-title">Weekly Sales</div>
+              <div class="dash-bars">
+                <div class="dash-bar" style="height:40%"><span>Mon</span></div>
+                <div class="dash-bar" style="height:65%"><span>Tue</span></div>
+                <div class="dash-bar" style="height:50%"><span>Wed</span></div>
+                <div class="dash-bar" style="height:80%"><span>Thu</span></div>
+                <div class="dash-bar active" style="height:95%"><span>Fri</span></div>
+                <div class="dash-bar" style="height:30%"><span>Sat</span></div>
+                <div class="dash-bar" style="height:20%"><span>Sun</span></div>
+              </div>
+            </div>
+            <div class="dash-ai-box">
+              <div class="dash-ai-title">🤖 AI Insights</div>
+              <div class="dash-ai-msg">Friday sales are 23% above your weekly average. Consider restocking Rice and Dal before the weekend rush.</div>
+              <div class="dash-ai-msg">Your best performing product this week is <strong>Basmati Rice</strong> with 48 units sold.</div>
+              <div class="dash-ai-msg">Predicted tomorrow's revenue: <strong>₹18,000 – ₹22,000</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Up and running in minutes</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <h3>Download & Register</h3>
+            <p>Install the app, create your account, and set up your business profile in under 2 minutes.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <h3>Add Your Products</h3>
+            <p>Add your products, set prices, and enter your current stock. Import from a spreadsheet or add manually.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <h3>Record Daily Sales</h3>
+            <p>Log each sale with a few taps. The app automatically updates inventory, revenue, and profit.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-content">
+            <h3>Get AI Insights</h3>
+            <p>Ask the AI assistant questions about your business and get instant answers and predictions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="tech" id="tech">
+    <div class="container">
+      <div class="section-label">Technology</div>
+      <h2 class="section-title">Built with modern technology</h2>
+      <div class="tech-grid">
+        <div class="tech-card">
+          <div class="tech-icon">📱</div>
+          <div class="tech-name">Flutter & Dart</div>
+          <div class="tech-desc">Cross-platform mobile app</div>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">☕</div>
+          <div class="tech-name">Java Spring Boot</div>
+          <div class="tech-desc">REST API & business logic</div>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🐍</div>
+          <div class="tech-name">Python & Scikit-learn</div>
+          <div class="tech-desc">AI predictions & analytics</div>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🗄️</div>
+          <div class="tech-name">MySQL</div>
+          <div class="tech-desc">Reliable data storage</div>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🐳</div>
+          <div class="tech-name">Docker</div>
+          <div class="tech-desc">Containerized deployment</div>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">☁️</div>
+          <div class="tech-name">AWS Cloud</div>
+          <div class="tech-desc">Scalable cloud hosting</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARGET USERS -->
+  <section class="users">
+    <div class="container">
+      <div class="section-label">Who It's For</div>
+      <h2 class="section-title">Perfect for every small business</h2>
+      <div class="users-grid">
+        <div class="user-card">🛒<span>Grocery Stores</span></div>
+        <div class="user-card">👗<span>Clothing Shops</span></div>
+        <div class="user-card">🍽️<span>Restaurants</span></div>
+        <div class="user-card">🏪<span>Retail Shops</span></div>
+        <div class="user-card">🏭<span>Wholesalers</span></div>
+        <div class="user-card">💼<span>SMEs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-badge">🚀 Coming Soon</div>
+        <h2>Be the first to try BizAI</h2>
+        <p>Join our early access list and get free premium features when we launch.</p>
+        <form class="cta-form" onsubmit="handleSubmit(event)">
+          <input type="text" placeholder="Your name" id="nameInput" required />
+          <input type="email" placeholder="Your email address" id="emailInput" required />
+          <input type="tel" placeholder="WhatsApp number (optional)" id="phoneInput" />
+          <select id="businessInput">
+            <option value="">Your business type</option>
+            <option>Grocery Store</option>
+            <option>Clothing Shop</option>
+            <option>Restaurant</option>
+            <option>Retail Shop</option>
+            <option>Wholesaler</option>
+            <option>Other</option>
+          </select>
+          <button type="submit" class="btn btn-primary btn-lg">Get Early Access →</button>
+        </form>
+        <div class="cta-success" id="ctaSuccess">
+          ✅ Thank you! We'll contact you when BizAI launches.
+        </div>
+        <div class="cta-features">
+          <span>✓ Free to use</span>
+          <span>✓ No credit card</span>
+          <span>✓ English, Hindi & Marathi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">📊</span>
+            <span class="logo-text">BizAI</span>
+          </div>
+          <p>Smart AI-powered business management for every small business owner.</p>
+          <p class="footer-credit">Built by <strong>Kiran Bhalerao</strong></p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#features">Features</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#how">How It Works</a>
+            <a href="#tech">Technology</a>
+          </div>
+          <div class="footer-col">
+            <h4>Business Types</h4>
+            <a href="#">Grocery Stores</a>
+            <a href="#">Retail Shops</a>
+            <a href="#">Restaurants</a>
+            <a href="#">Wholesalers</a>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="mailto:kiranbhalerao0101@gmail.com">kiranbhalerao0101@gmail.com</a>
+            <a href="#contact">Early Access</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BizAI — AI Business Assistant & Profit Tracker. Built by Kiran Bhalerao.</p>
+        <p><em>Smart Business. Better Decisions. More Growth. 🚀</em></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
